@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Walks: Turning Chance into Knowledge</title>
+  <!-- React from CDN — no build step needed -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="root"></div>
+
+<!-- script.js uses React.createElement directly — no transpiler needed -->
+<script src="script.js"></script>
+
+<!--
+  ══════════════════════════════════════════════════════════════════════════
+  REFLECTION (150–250 words)
+  ══════════════════════════════════════════════════════════════════════════
+
+  (a) Idea engaged from Metropolis & Ulam (1949)
+  The article's central claim is that a computer can study a complicated
+  stochastic process not by solving equations but by simulating many random
+  trials and reading patterns from the aggregate. Metropolis and Ulam focused
+  on neutron diffusion and chain reactions — problems where the state space
+  is far too large for direct calculation. This artifact enacts that same
+  move: rather than computing the diffusion equation, it generates hundreds
+  of independent random walks and lets the Gaussian cloud emerge from the
+  ensemble.
+
+  (b) Design choices in translation
+  The 4-directional lattice walk directly mirrors the discrete models in the
+  paper. The heatmap turns the canvas into a probability density diagram,
+  making the invisible distribution visible as it accumulates. Barrier drawing
+  demonstrates Monte Carlo's ability to handle boundary conditions — a key
+  advantage over analytic methods. The X drift slider models a biased
+  environment, and pairing it with the Gaussian σ rings lets students see
+  exactly where theory breaks down. Particle reproduction encodes the branching
+  chain reactions that originally motivated Los Alamos to develop Monte Carlo.
+
+  (c) What the artifact reveals
+  Running the simulation shows something the paper argues but cannot show:
+  randomness is productive. Each particle's path is meaningless in isolation;
+  the cloud of paths carries precise, lawful information. The σ rings make
+  this claim testable in real time — the simulated cloud converges on the
+  theoretical prediction. Computation here does not execute known formulas;
+  it manufactures knowledge about systems where no closed formula exists.
+  ══════════════════════════════════════════════════════════════════════════
+-->
+
+</body>
+</html>
